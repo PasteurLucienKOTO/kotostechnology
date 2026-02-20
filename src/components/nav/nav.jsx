@@ -7,9 +7,9 @@ export default function Nav() {
   return (
     <nav className='box nav'>
       <ul className='href'>
-          <Link to = "/"><a>Accueil</a></Link>
-          <Link to = "/service"><a>Service</a></Link>
-          <Link to = "/contact"><a>Contact</a></Link>
+          <Link to = "/">Accueil</Link>
+          <Link to = "/service">Service</Link>
+          <Link to = "/contact">Contact</Link>
         </ul>
     </nav>
   )
