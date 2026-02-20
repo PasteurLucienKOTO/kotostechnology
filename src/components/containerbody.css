@@ -1,0 +1,13 @@
+.containerbody {
+    /*background-color: green;*/
+    height: 40.6em;
+    width: 100%;
+    color: red;
+    display: flex;
+    /*margin-bottom: 15px;*/
+   margin-block-start: 10px;
+   margin-block-end: 10px;
+    gap: 10px;
+
+
+}

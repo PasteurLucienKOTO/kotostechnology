@@ -1,0 +1,68 @@
+.header {
+ background-color: #d1f0ff;
+ height: 20vh;
+ width: 100%;
+ color: red;
+  padding: 30px;
+ justify-content: center;
+  align-items: center;
+  display: flex; 
+  
+}
+
+.header .forma {
+  display: flex;
+  text-align:left;
+  height: 200px;
+  width: 200px;
+  padding-right:  180px;
+}
+
+.header .h1 {
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+  padding-right: 361px;
+
+ }
+
+/* Header standard (64px) 
+.header {
+  height: 64px;
+}
+
+/* Logo image */
+/*.logo img {
+  height: 36px;       /* 56% du header 
+  width: auto;        /* largeur automatique 
+  max-width: 160px;   /* évite un logo trop large 
+  object-fit: contain;
+}
+
+/* Logo texte 
+.logo-text {
+  font-size: 1.3rem;  /* ~21px 
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Logo icône + texte côte à côte 
+.logo-icon {
+  width: 36px;
+  height: 36px;
+}*/
+
+
+
+/* ###Tailles de fichiers source à préparer
+
+logo.svg          → format idéal (vectoriel, toutes tailles)
+logo-192x192.png  → PWA / icône Android
+logo-512x512.png  → PWA splash screen
+logo-32x32.png    → favicon navigateur
+logo-180x180.png  → icône iPhone (apple-touch-icon)
+
+
+*/
+
+

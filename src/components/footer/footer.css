@@ -1,0 +1,26 @@
+.footer {
+  background-color: rgb(102, 205, 170);
+  height: 60px;
+  justify-content: center;
+  align-items: center;
+  display: flex; 
+
+}
+
+.fin {
+  background-color: #333; 
+  color: white; 
+  padding: 5px; 
+  text-align: center;
+  border-radius: 10px;
+}
+
+.contact {
+  color: white; 
+  text-decoration: none;
+}
+
+.legal {
+  color: white;
+   text-decoration: none;
+}

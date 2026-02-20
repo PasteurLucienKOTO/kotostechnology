@@ -1,3 +1,137 @@
+.div-content {
+/* display: flex;*/
+  margin: 10px;
+  font-family: arial, sans-serif;
+  text-align: center;
+  
+}
+
+
+a {
+  list-style: none;           /*upprime les puces */
+  display: flex;               /*Menu horizontal */
+  text-decoration: none;
+  color: blueviolet;                /*Couleur des liens */
+  Font-weight:bolder;
+  background-color: pink;         /*ffet au survol*/ 
+  justify-content:space-around;
+  flex-direction: row;
+  
+}
+
+
+.href {
+  display: flex;
+  justify-content: space-around;
+  text-decoration: none;
+ list-style: none;
+  background-color: pink;
+  gap: 250px;
+}
+
+.h2 {
+  
+  justify-content: center;
+  align-content: start;
+}
+
+.p {
+  
+  justify-content:center;
+  text-align: center;
+}
+
+.ul {
+  justify-content: center;
+  align-items:center;
+  display: flex;
+
+}
+
+li {
+  justify-content: end;
+  align-items: end;
+}
+
+.box {
+justify-content: center;
+  border-radius: 10px;
+ /* display: flex;
+  align-items: center;*/
+  /*font-family: monospace;
+  font-weight: 500;
+  font-size: 13px;*/
+}
+
+
+ /* max-width: 600px;*/
+  
+    /*n definit une grille de 2 colonnes et de 4 ligne
+    grid-template-areas: 
+     "header header"
+     "nav nav"
+     "main aside"
+     "footer footer";
+     grid-template-columns: 1fr 0.6fr;
+     grid-template-rows: auto auto 1fr 1fr auto;
+     
+     background: white;
+     border-radius: 16px;
+     box-shadow: 0 8px rgb(0, 0, 0, 0.12);
+
+}
+
+/* on assigne chaque balise à sa zone définie plus haut
+header {grid-area: header;}
+nav {grid-area: nav;}
+aside {grid-area: aside;}
+footer {grid-area: footer;}
+
+.main-content {
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}*/
+
+
+/*.App {
+  border: 10px solid white;
+  
+}
+
+.App-header {
+  background-color: blue;
+  color: aliceblue;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  border-top: 5px;
+  
+}*/
+
+
+ 
+/*
+.section {
+  background-color: yellow;
+  width: 300px;
+  height: 300px;
+  justify-content: flex-end;
+  
+}
+
+.strong {
+  display: flex;
+  justify-content: flex-end;
+  background-color: antiquewhite;
+  align-content: end;
+  text-align: end;
+  
+
+}
+
 .App {
   text-align: center;
 }
@@ -22,7 +156,7 @@
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
-}
+}*/
 
 .App-link {
   color: #61dafb;

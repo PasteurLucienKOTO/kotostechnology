@@ -1,0 +1,21 @@
+.nav {
+  background-color: pink;
+  height: 5vh;
+  width: 100%;
+  color: red;
+  margin-top: 10px;
+  align-items: center;
+   display: flex; 
+}
+
+/*.na {
+  /*list-style: none; */           /* Supprime les puces */
+ /* display: flex;               /* Menu horizontal */
+  /*text-decoration: none;
+  color: red;                /* Couleur des liens */
+  /*font-weight:bolder;
+  background-color: pink;    /* Effet au survol */
+  /*justify-content:space-between;
+  flex-direction: 'raw';
+  gap: 20px;
+}*/
